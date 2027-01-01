@@ -1,0 +1,6 @@
+# Editor files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
